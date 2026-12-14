@@ -337,7 +337,7 @@
         <p class="proj-name">Autonomous Multi-Agent<br>Research Assistant</p>
         <a class="ext" href="https://github.com/AnushaVyas/Autonomous-Multi-Agent-Research-Assistant" target="_blank" rel="noopener">Code &#8599;</a>
       </div>
-      <p>Production multi-agent agentic system using LangGraph and LlamaIndex with Tavily web search and RAG-powered synthesis across 50,000 indexed documents, enabling autonomous multi-step tool use and function calling. Sub-8-second query latency via parallel workflows, Pinecone vector caching, and streaming inference over FastAPI with SSE, sustaining 99.4% uptime under 200 concurrent users.</p>
+      <p>Multi-agent system built with LangGraph and LlamaIndex, combining Tavily web search with RAG synthesis over 50,000 indexed documents for autonomous multi-step tool use. Parallel workflows, Pinecone caching and FastAPI streaming deliver sub-8-second answers at 99.4% uptime for 200 concurrent users.</p>
       <div class="tags"><span class="tag">LangGraph</span><span class="tag">LlamaIndex</span><span class="tag">RAG</span><span class="tag">Pinecone</span><span class="tag">FastAPI</span></div>
     </div>
     <div class="proj">
@@ -345,7 +345,7 @@
         <p class="proj-name">Real-Time Financial News<br>Sentiment Pipeline</p>
         <a class="ext" href="https://github.com/AnushaVyas/Real-Time-Financial-News-Sentiment-Pipeline" target="_blank" rel="noopener">Code &#8599;</a>
       </div>
-      <p>End-to-end streaming NLP pipeline using Apache Kafka and FinBERT classifying financial news sentiment at 2,000 articles per minute across 14 live sources, surfaced on a Streamlit dashboard with sub-2-second publication-to-score latency. A batch inference layer with PyTorch and Redis caching labelled 840,000 historical records, lifting downstream F1 from 0.74 to 0.89.</p>
+      <p>Streaming NLP pipeline using Apache Kafka and FinBERT that scores financial news sentiment at 2,000 articles per minute from 14 live sources, with sub-2-second latency to a Streamlit dashboard. A PyTorch batch layer with Redis caching labelled 840,000 historical records, lifting F1 from 0.74 to 0.89.</p>
       <div class="tags"><span class="tag">Kafka</span><span class="tag">FinBERT</span><span class="tag">PyTorch</span><span class="tag">Redis</span><span class="tag">Streamlit</span></div>
     </div>
     <div class="proj">
@@ -353,7 +353,7 @@
         <p class="proj-name">DeepFake Detection<br>Vision-KAN + Vision-LSTM</p>
         <a class="ext" href="https://github.com/AnushaVyas/Deepfake-Detection-using-VisionKAN-and-Vision-LSTM" target="_blank" rel="noopener">Code &#8599;</a>
       </div>
-      <p>Dual-encoder hybrid pairing a 24-layer Vision-KAN transformer for spatial artifact detection with a Vision-LSTM modeling sequential dependencies across patches. Trained on 100k+ DFDC images: 96.5% accuracy, 0.981 ROC-AUC, 0.94 F1, 3.9% EER.</p>
+      <p>Dual-encoder hybrid pairing a 24-layer Vision-KAN transformer for spatial artifact detection with a Vision-LSTM that models dependencies across patches within each image. Trained on 100k+ DFDC face images: 96.5% accuracy, 0.981 ROC-AUC, 0.94 F1 and 3.9% EER, beating a CNN-LSTM baseline.</p>
       <div class="tags"><span class="tag">PyTorch</span><span class="tag">Computer Vision</span><span class="tag">Transformers</span><span class="tag">Deep Learning</span></div>
     </div>
     <div class="proj">
@@ -361,7 +361,7 @@
         <p class="proj-name">Cloud Resume Analyzer</p>
         <a class="ext" href="https://github.com/AnushaVyas/Cloud-Resume-Analyzer" target="_blank" rel="noopener">Code &#8599;</a>
       </div>
-      <p>Semantic matching over 3,000+ resume PDFs using S-BERT embeddings (all-MiniLM-L6-v2, 384-dim) via Hugging Face. Ranks candidate-to-role fit by cosine similarity, served from a Flask backend on AWS with S3 storage.</p>
+      <p>Semantic matcher that ranks 3,000+ resume PDFs against a job description using S-BERT embeddings (all-MiniLM-L6-v2) and cosine similarity. A Flask backend on AWS extracts text with pdfminer and OCR fallback, stores files in S3, and serves results to a React upload interface.</p>
       <div class="tags"><span class="tag">NLP</span><span class="tag">S-BERT</span><span class="tag">Flask</span><span class="tag">AWS</span></div>
     </div>
     <div class="proj">
@@ -369,7 +369,7 @@
         <p class="proj-name">Hand Gesture Recognition</p>
         <a class="ext" href="https://github.com/AnushaVyas/Hand-Gesture-Recognition" target="_blank" rel="noopener">Code &#8599;</a>
       </div>
-      <p>Real-time vision system at 30 FPS with MediaPipe and OpenCV, classifying 10+ gestures from 21-point landmark geometry at 92% accuracy. Temporal smoothing and dynamic thresholding cut false positives under continuous use.</p>
+      <p>Real-time vision system at 30 FPS using MediaPipe and OpenCV, classifying 10+ gestures from 21-point hand landmarks at 92% accuracy. Gestures control the computer hands-free: pinch to click or drag, swipe to scroll and switch tabs, and thumb-index distance to set brightness.</p>
       <div class="tags"><span class="tag">MediaPipe</span><span class="tag">OpenCV</span><span class="tag">Python</span><span class="tag">Real-time</span></div>
     </div>
     <div class="proj">
@@ -377,7 +377,7 @@
         <p class="proj-name">E-Commerce Customer<br>Segmentation</p>
         <a class="ext" href="https://github.com/AnushaVyas/E-Commerce-Customer-Segmentation" target="_blank" rel="noopener">Code &#8599;</a>
       </div>
-      <p>Segmented ~4,000 customers from a year of UCI online retail transactions. NLTK keyword extraction and K-Means (tuned by silhouette score) grouped products into 5 categories and customers into 11 segments by basket value, visit frequency and category spend. After benchmarking six classifiers, a soft-voting ensemble of Random Forest, Gradient Boosting and Logistic Regression predicts a new customer's segment from their first purchase, correctly classifying 75% on held-out final-two-months data.</p>
+      <p>Segmented ~4,000 customers from a year of UCI retail transactions, using NLTK and K-Means to form 5 product categories and 11 customer segments. A soft-voting ensemble of Random Forest, Gradient Boosting and Logistic Regression predicts a new customer's segment from their first purchase with 75% accuracy.</p>
       <div class="tags"><span class="tag">scikit-learn</span><span class="tag">K-Means</span><span class="tag">PCA</span><span class="tag">NLTK</span><span class="tag">Ensemble Learning</span></div>
     </div>
   </div>
